@@ -140,6 +140,28 @@ background:#333;
 color:white;
 }
 
+.guide{
+max-width:700px;
+margin:0 auto 10px;
+padding:0 20px;
+}
+.guide details{
+background:rgba(255,255,255,.08);
+border:1px solid rgba(255,255,255,.1);
+border-radius:15px;
+padding:14px 18px;
+}
+.guide summary{
+cursor:pointer;
+font-weight:600;
+color:#ffcc80;
+}
+.guide ol{
+margin:12px 0 0 20px;
+font-size:14px;
+color:#ddd;
+line-height:1.7;
+}
 footer{
 text-align:center;
 padding:30px;
@@ -173,10 +195,22 @@ Wilson Cruz · Consultor de Marketing Digital y Desarrollo Web
 <input type="text" id="search" placeholder="Buscar aplicación...">
 </div>
 
+<div class="guide">
+<details>
+<summary>📖 Guía de inicio rápido</summary>
+<ol>
+<li>Escribe en el buscador el nombre de la app o una categoría (por ejemplo "eventos" o "radio").</li>
+<li>Pulsa <b>Abrir</b> para entrar a la aplicación en una pestaña nueva.</li>
+<li>Pulsa <b>Copiar</b> para copiar el enlace y enviarlo por WhatsApp o redes.</li>
+<li>El número de arriba muestra el total de aplicaciones disponibles.</li>
+</ol>
+</details>
+</div>
+
 <div id="content"></div>
 
 <footer>
-© 2026 Wilson Cruz · Todos los proyectos en un solo lugar
+© 2026 Wilson Cruz · Todos los proyectos en un solo lugar<br><small>Versión 1.1 · Actualizado 30 nov 2026</small>
 </footer>
 
 <script>
@@ -232,7 +266,8 @@ cat:"🎁 Promociones y Lanzamientos",
 items:[
 ["Promo Go Pollos","🎉","Promociones",B+"promo-go-pollos"],
 ["Hard Launch","🚀","Lanzamientos de apps, presentación y cuenta regresiva",B+"HardLaunch"],
-["Lanzamiento","🎊","Pantalla de lanzamiento, sorteo y presentación",B+"Lanzamiento"]
+["Lanzamiento","🎊","Pantalla de lanzamiento, sorteo y presentación",B+"Lanzamiento"],
+["Ruleta","🎡","Ruleta de sorteo de premios, editable con imagen",B+"Ruleta"]
 ]
 },
 
@@ -245,7 +280,9 @@ items:[
 ["Tickets QR","🎟️","Eventos con QR: boletos, ventas, foto, logo y zonas",B+"ticketsqr"],
 ["Noche de Talentos","🎤","Show de noche de talentos y más",B+"nt"],
 ["Entrevistas","🗓️","Entrevistas de barrio/estaca con pantalla de espera",B+"Entrevistas"],
-["Despedida","🕊️","Mensajes en funerales",B+"Despedida"]
+["Despedida","🕊️","Mensajes en funerales",B+"Despedida"],
+["Desfile","🎓","Desfile de graduación: lista de egresados, foto y video",B+"Desfile"],
+["Muro Digital 3D","🧱","Auspiciadores y presentador",B+"MuroDigital3D"]
 ]
 },
 
@@ -254,6 +291,7 @@ cat:"🎯 Fidelización y Negocios",
 items:[
 ["Cliente Fiel","💎","Fidelización de clientes con QR",B+"ClienteFiel"],
 ["Pasanaco","💰","Pasanaco: cobros y control de pagos",B+"Pasanaco"],
+["Gift Cards","🎁","Tarjetas de regalo digitales con QR",B+"GiftCards"],
 ["Memorial QR","🪦","Memorial digital",B+"memorial-qr"],
 ["Stylos Smith","✂️","Salón de Belleza",B+"Stylos-Smith-Study"],
 ["Ferretería","🔩","Demo ferretería",B+"webferreteria"]
@@ -266,7 +304,9 @@ items:[
 ["Trinity Radio","📻","Radio por internet potenciado por Caster.fm y diseñado por Jedis Web Solutions",B+"TrinityRadio"],
 ["Marcador Soccer","⚽","Gráficos de marcador de fútbol soccer",B+"MarcadorSoccer"],
 ["Gráficos TV Pro","📡","Gráficos profesionales para TV y transmisiones",B+"GraficosTvPro"],
-["Movie Narco Héroe","🎬","Proyecto de película",B+"MovieNarcoHeroe"]
+["Movie Narco Héroe","🎬","Proyecto de película",B+"MovieNarcoHeroe"],
+["Karaoke YT","🎤","Rockola karaoke online con QR y panel",B+"KaraokeYT"],
+["Teleprompter Pro","📜","Teleprompter profesional",B+"TeleprompterPro"]
 ]
 },
 
@@ -283,6 +323,10 @@ items:[
 cat:"🛠️ Herramientas",
 items:[
 ["Creador de Calendarios","🗓️","Calendarios A4, A5, A3 y de bolsillo personalizables con logo, foto y fondo",B+"CreadorCalendarios"],
+["Cartas Ejecutivas","💼","Creador de cartas ejecutivas",B+"CartasEjecutivas"],
+["Neon Studio","💡","Letrero neón y cotización con vista previa",B+"NeonStudio"],
+["Lenticular","🖼️","Imprimir lenticular con 2 imágenes",B+"Lenticular"],
+["QR Studio","🔳","Creación de QR fijo y dinámico",B+"QrStudio"],
 ["HomeCam","📹","Proyecto multimedia","https://vdo.ninja/?view=gopollosrhosse&password=clave2026&cleanoutput&autostart"]
 ]
 }
